@@ -101,4 +101,3 @@ The baseline comes from the team's standalone HSV script. The deployed Part II c
 
 The course project follows the ROBOTIS TurtleBot3 AutoRace task. The segmentation code uses TorchVision's DeepLabV3 implementation. The original Robotpart2 documentation credits OpenAI Codex for implementation assistance. Codex also helped organize the repository, adapt the offline tests and verify the reported scores.
 
-The course restricts code sharing. Keep this submission private and follow the instructor's rules on collaboration and AI assistance.
