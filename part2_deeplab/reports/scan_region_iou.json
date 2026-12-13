@@ -1,0 +1,98 @@
+{
+  "scope": "Binary masks before geometric filtering, pooled across test frames. Exclude target 255. Score each color independently.",
+  "width": 384,
+  "height": 288,
+  "rows_inclusive_zero_based": [
+    178,
+    270
+  ],
+  "groups": {
+    "all": {
+      "images": 40,
+      "hsv": {
+        "yellow": {
+          "intersection": 51712,
+          "union": 77907,
+          "iou": 0.6637657720102174
+        },
+        "white": {
+          "intersection": 36228,
+          "union": 76462,
+          "iou": 0.47380398106248856
+        },
+        "lane_mean_iou": 0.568784876536353
+      },
+      "deeplabv3": {
+        "yellow": {
+          "intersection": 50600,
+          "union": 80618,
+          "iou": 0.6276513929891587
+        },
+        "white": {
+          "intersection": 36989,
+          "union": 59858,
+          "iou": 0.6179458050720037
+        },
+        "lane_mean_iou": 0.6227985990305812
+      }
+    },
+    "lights_on": {
+      "images": 21,
+      "hsv": {
+        "yellow": {
+          "intersection": 29827,
+          "union": 47223,
+          "iou": 0.6316201850793046
+        },
+        "white": {
+          "intersection": 17700,
+          "union": 42460,
+          "iou": 0.4168629298162977
+        },
+        "lane_mean_iou": 0.5242415574478012
+      },
+      "deeplabv3": {
+        "yellow": {
+          "intersection": 27475,
+          "union": 45462,
+          "iou": 0.6043508864546214
+        },
+        "white": {
+          "intersection": 17055,
+          "union": 30013,
+          "iou": 0.5682537567054277
+        },
+        "lane_mean_iou": 0.5863023215800245
+      }
+    },
+    "lights_off": {
+      "images": 19,
+      "hsv": {
+        "yellow": {
+          "intersection": 21885,
+          "union": 30684,
+          "iou": 0.7132381697301525
+        },
+        "white": {
+          "intersection": 18528,
+          "union": 34002,
+          "iou": 0.5449091229927652
+        },
+        "lane_mean_iou": 0.6290736463614588
+      },
+      "deeplabv3": {
+        "yellow": {
+          "intersection": 23125,
+          "union": 35156,
+          "iou": 0.6577824553419046
+        },
+        "white": {
+          "intersection": 19934,
+          "union": 29845,
+          "iou": 0.6679175741330206
+        },
+        "lane_mean_iou": 0.6628500147374625
+      }
+    }
+  }
+}

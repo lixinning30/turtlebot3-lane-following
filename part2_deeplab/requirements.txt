@@ -1,0 +1,6 @@
+# Use system OpenCV, cv_bridge and ROS 2 Humble for live driving.
+# Keep NumPy on the 1.x ABI for the Humble system packages.
+numpy>=1.26,<2
+Pillow>=10,<14
+torch>=2.5,<3
+torchvision>=0.20,<1

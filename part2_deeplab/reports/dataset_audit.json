@@ -1,0 +1,237 @@
+{
+  "dataset_root": "dataset",
+  "splits": {
+    "train": {
+      "images": 194,
+      "annotations": 209,
+      "usable_pairs": 194,
+      "unpaired_images": 0,
+      "shapes": {
+        "clipped_boundary_points": 0,
+        "yellow_line": 218,
+        "white_line": 191,
+        "overlap_pixels_ignored": 0,
+        "ignored_track": 67,
+        "indexed_masks": 20
+      }
+    },
+    "validation": {
+      "images": 61,
+      "annotations": 61,
+      "usable_pairs": 61,
+      "unpaired_images": 0,
+      "shapes": {
+        "clipped_boundary_points": 0,
+        "yellow_line": 79,
+        "white_line": 128,
+        "ignored_track": 25,
+        "overlap_pixels_ignored": 0
+      }
+    },
+    "test": {
+      "images": 40,
+      "annotations": 44,
+      "usable_pairs": 40,
+      "unpaired_images": 0,
+      "shapes": {
+        "clipped_boundary_points": 10,
+        "yellow_line": 44,
+        "white_line": 42,
+        "overlap_pixels_ignored": 8363,
+        "ignored_track": 4
+      }
+    }
+  },
+  "errors": [
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000000.json",
+      "error": "image not found (imagePath='../000000.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000003.json",
+      "error": "image not found (imagePath='../000003.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000004.json",
+      "error": "image not found (imagePath='../000004.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000005.json",
+      "error": "image not found (imagePath='../000005.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000006.json",
+      "error": "image not found (imagePath='../000006.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000009.json",
+      "error": "image not found (imagePath='../000009.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000011.json",
+      "error": "image not found (imagePath='../000011.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000012.json",
+      "error": "image not found (imagePath='../000012.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000013.json",
+      "error": "image not found (imagePath='../000013.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000014.json",
+      "error": "image not found (imagePath='../000014.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000015.json",
+      "error": "image not found (imagePath='../000015.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000017.json",
+      "error": "image not found (imagePath='../000017.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000018.json",
+      "error": "image not found (imagePath='../000018.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000019.json",
+      "error": "image not found (imagePath='../000019.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000020.json",
+      "error": "image not found (imagePath='../000020.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000021.json",
+      "error": "image not found (imagePath='../000021.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000022.json",
+      "error": "image not found (imagePath='../000022.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on/seg/000023.json",
+      "error": "image not found (imagePath='../000023.png', sequence='tb3_autorace_circle_lights_on')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000000.json",
+      "error": "image not found (imagePath='../000000.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000002.json",
+      "error": "image not found (imagePath='../000002.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000004.json",
+      "error": "image not found (imagePath='../000004.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000005.json",
+      "error": "image not found (imagePath='../000005.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000006.json",
+      "error": "image not found (imagePath='../000006.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000007.json",
+      "error": "image not found (imagePath='../000007.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000008.json",
+      "error": "image not found (imagePath='../000008.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000009.json",
+      "error": "image not found (imagePath='../000009.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000010.json",
+      "error": "image not found (imagePath='../000010.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000011.json",
+      "error": "image not found (imagePath='../000011.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000013.json",
+      "error": "image not found (imagePath='../000013.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000015.json",
+      "error": "image not found (imagePath='../000015.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000016.json",
+      "error": "image not found (imagePath='../000016.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000017.json",
+      "error": "image not found (imagePath='../000017.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000018.json",
+      "error": "image not found (imagePath='../000018.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000019.json",
+      "error": "image not found (imagePath='../000019.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "train/labels/tb3_autorace_circle_lights_on_inverse/seg/000024.json",
+      "error": "image not found (imagePath='../000024.png', sequence='tb3_autorace_circle_lights_on_inverse')"
+    },
+    {
+      "annotation": "test/labels/tb3_autorace_lights_off_inverse/000003.json",
+      "error": "image not found (imagePath='../000003.png', sequence='tb3_autorace_lights_off_inverse')"
+    },
+    {
+      "annotation": "test/labels/tb3_autorace_lights_off_inverse/000017.json",
+      "error": "image not found (imagePath='../000017.png', sequence='tb3_autorace_lights_off_inverse')"
+    },
+    {
+      "annotation": "test/labels/tb3_autorace_lights_off_inverse/000020.json",
+      "error": "image not found (imagePath='../000020.png', sequence='tb3_autorace_lights_off_inverse')"
+    },
+    {
+      "annotation": "test/labels/tb3_autorace_lights_off_inverse/000026.json",
+      "error": "image not found (imagePath='../000026.png', sequence='tb3_autorace_lights_off_inverse')"
+    }
+  ],
+  "warnings": [
+    {
+      "image": "test/images/tb3_autorace_bag_lights_on/000012.png",
+      "warning": "subpixel boundary overshoot clipped during rasterization",
+      "points": 2
+    },
+    {
+      "image": "test/images/tb3_autorace_bag_lights_on_2/000008.png",
+      "warning": "subpixel boundary overshoot clipped during rasterization",
+      "points": 1
+    },
+    {
+      "image": "test/images/tb3_autorace_circle_ground_lights_off/000002.png",
+      "warning": "subpixel boundary overshoot clipped during rasterization",
+      "points": 1
+    },
+    {
+      "image": "test/images/tb3_autorace_circle_ground_lights_off/000012.png",
+      "warning": "subpixel boundary overshoot clipped during rasterization",
+      "points": 4
+    },
+    {
+      "image": "test/images/tb3_autorace_circle_ground_lights_on/000014.png",
+      "warning": "subpixel boundary overshoot clipped during rasterization",
+      "points": 2
+    },
+    {
+      "image": "test/images/tb3_autorace_circle_ground_lights_on_inverse/000005.png",
+      "warning": "yellow/white polygon overlap excluded from supervision; inspect annotation",
+      "pixels": 8363
+    }
+  ],
+  "cross_split_duplicates": [],
+  "ready": false
+}

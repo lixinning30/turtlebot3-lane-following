@@ -1,0 +1,41 @@
+# Python, editors and local settings
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+.pytest_cache/
+.cache/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+
+# ROS 2 and recordings
+build/
+install/
+log/
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.webm
+*.mov
+lane_failures/
+
+# Training data, outputs and historical snapshots
+dataset/
+prepared/
+predictions/
+runs/
+versions/
+*.zip
+*.tar.gz
+*.pth
+*.pt
+!part2_deeplab/models/lane_model.pt
+*.pptx
+*.pdf

@@ -1,0 +1,32 @@
+{
+  "scope": "local ROS 2 loopback with recorded image as simulated camera and no hardware",
+  "validation_frames": 61,
+  "input_height_width": [
+    288,
+    384
+  ],
+  "validation_modes_for_static_frames": {
+    "NEAR PAIR": 6,
+    "NO LANE": 4,
+    "DUAL": 51
+  },
+  "median_inference_ms": 30.0,
+  "p95_inference_ms": 31.3,
+  "checks": {
+    "raw": {
+      "max_command_mps": 0.159,
+      "overlays": 25,
+      "timeout_stop": true,
+      "lane_loss_stop": true,
+      "reacquisition": true
+    },
+    "compressed": {
+      "max_command_mps": 0.159,
+      "overlays": 25,
+      "timeout_stop": true,
+      "lane_loss_stop": true,
+      "reacquisition": true
+    },
+    "preview_has_no_motor_publisher": true
+  }
+}

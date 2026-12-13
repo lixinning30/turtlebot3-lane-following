@@ -1,0 +1,42 @@
+{
+  "iou": {
+    "background": 0.9819447710597944,
+    "yellow_line": 0.6124528348266411,
+    "white_line": 0.5616395616395616
+  },
+  "dice": {
+    "background": 0.9908901452735481,
+    "yellow_line": 0.7596536426970746,
+    "white_line": 0.7192947405224515
+  },
+  "mean_iou": 0.718679055841999,
+  "lane_mean_iou": 0.5870461982331014,
+  "pixel_accuracy": 0.9823630262883273,
+  "confusion_matrix": [
+    [
+      6455464,
+      41136,
+      26802
+    ],
+    [
+      21645,
+      99662,
+      0
+    ],
+    [
+      29115,
+      283,
+      72005
+    ]
+  ],
+  "split": "validation",
+  "samples": 61,
+  "checkpoint": "models/lane_model.pt",
+  "epoch": 1,
+  "input_size": [
+    288,
+    384
+  ],
+  "allow_incomplete": true,
+  "resolution": "model input size"
+}
